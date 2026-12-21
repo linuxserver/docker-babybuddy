@@ -7,7 +7,7 @@ alpine-keys             2.6-r0            apk
 alpine-release          3.24.4-r0         apk                      
 annotated-types         0.8.0             python                   
 apache2-utils           2.4.72-r0         apk                      
-apk-tools               3.0.11-r0         apk                      
+apk-tools               3.0.12-r0         apk                      
 apr                     1.7.6-r0          apk                      
 apr-util                1.6.4-r0          apk                      
 argon2-libs             20190702-r5       apk                      
@@ -70,7 +70,7 @@ jmespath                1.1.0             python
 jpeg                    9f-r0             apk                      
 jq                      1.8.2-r0          apk                      
 jupyterlab-plotly       6.9.0             npm     (+1 duplicate)   
-libapk                  3.0.11-r0         apk                      
+libapk                  3.0.12-r0         apk                      
 libattr                 2.5.2-r2          apk                      
 libbsd                  0.12.2-r0         apk                      
 libbz2                  1.0.8-r6          apk                      
@@ -106,7 +106,7 @@ mpdecimal               4.0.1-r0          apk
 musl                    1.2.6-r3          apk                      
 musl-utils              1.2.6-r3          apk                      
 mysqlclient             2.3.2             python                   
-nano                    9.3-r0            apk                      
+nano                    9.4-r0            apk                      
 narwhals                2.26.0            python                   
 ncurses-terminfo-base   6.6_p20260516-r0  apk                      
 netcat-openbsd          1.234.1-r0        apk                      
@@ -158,7 +158,7 @@ setuptools              84.2.1            python
 shadow                  4.20.4-r0         apk                      
 six                     1.17.0            python                   
 skalibs-libs            2.15.0.0-r0       apk                      
-sqlite-libs             3.54.1-r0         apk                      
+sqlite-libs             3.54.1-r1         apk                      
 sqlparse                0.6.0             python                   
 ssl_client              1.37.0-r32        apk                      
 tablib                  3.10.0            python                   
